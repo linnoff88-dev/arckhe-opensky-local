@@ -58,7 +58,7 @@ def _conferir(a):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="python3 -m kit", description="Kit opensky-local (INEMA)")
+    p = argparse.ArgumentParser(prog="python3 -m kit", description="Kit opensky-local (ARCKHÉ AI)")
     s = p.add_subparsers(dest="cmd", required=True)
     r = s.add_parser("rota", help="local ou visão?")
     r.add_argument("pedidos", nargs="*")

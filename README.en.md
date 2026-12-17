@@ -1,6 +1,6 @@
-# OpenSky Local — free kit from INEMA
+# OpenSky Local — free kit from ARCKHÉ AI
 
-[![OpenSky Local](guia/assets/banner-en.jpg)](https://inematds.github.io/opensky-local/guia/en/)
+[![OpenSky Local](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-opensky-local/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 English · 🇪🇸 [Español](README.es.md)**
 
@@ -10,21 +10,21 @@ OpenSky is a free, open-source agent that operates your computer through voice o
 
 ## 📖 User guide
 
-Full guide · **https://inematds.github.io/opensky-local/guia/en/**
+Full guide · **https://linnoff88-dev.github.io/arckhe-opensky-local/guia/en/**
 
 Build from scratch · [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
 
 ## Prompt to paste into your AI
 
 ```text
-Read the repository at https://github.com/inematds/opensky-local (the README and the kit folder). Explain in plain language what OpenSky does, what leaves my computer with each connection, and what the risks are. Wait for my approval before installing or changing anything. First, ask me what operating system I use, whether I want everything to stay on my computer, whether I have a ChatGPT subscription, and how much memory I have. Download the kit into a folder of mine, run the tests, and show me that they passed. Run "python3 -m kit escolher" with my answers and explain the recommendation. Once I approve, show me which file to download from the official releases page and how to verify its SHA256 checksum. Then walk me through installation and permissions one step at a time. The first test runs without AI: "label Olá" and "Role para baixo". Then open the kit's benchmark and give me the ready-to-use prompt for the sales dashboard. I'll paste it into OpenSky, and you'll run "python3 -m kit conferir" with its response and tell me the score. Remind me to keep "Ask for every action" enabled before doing anything involving money, sending, or deletion.
+Read the repository at https://github.com/linnoff88-dev/arckhe-opensky-local (the README and the kit folder). Explain in plain language what OpenSky does, what leaves my computer with each connection, and what the risks are. Wait for my approval before installing or changing anything. First, ask me what operating system I use, whether I want everything to stay on my computer, whether I have a ChatGPT subscription, and how much memory I have. Download the kit into a folder of mine, run the tests, and show me that they passed. Run "python3 -m kit escolher" with my answers and explain the recommendation. Once I approve, show me which file to download from the official releases page and how to verify its SHA256 checksum. Then walk me through installation and permissions one step at a time. The first test runs without AI: "label Olá" and "Role para baixo". Then open the kit's benchmark and give me the ready-to-use prompt for the sales dashboard. I'll paste it into OpenSky, and you'll run "python3 -m kit conferir" with its response and tell me the score. Remind me to keep "Ask for every action" enabled before doing anything involving money, sending, or deletion.
 ```
 
 ## Try without installing and where to download
 
-- **Just want to see how it works?** The [guide](https://inematds.github.io/opensky-local/guia/en/) covers the three ways requests are handled, what leaves your computer, and the available safeguards.
+- **Just want to see how it works?** The [guide](https://linnoff88-dev.github.io/arckhe-opensky-local/guia/en/) covers the three ways requests are handled, what leaves your computer, and the available safeguards.
 - **Where can I download OpenSky?** Official installers are at https://github.com/saadkamal/opensky/releases (Windows, Mac, Linux).
-- **Where can I download the kit?** The kit comes as a folder of Python files at https://github.com/inematds/opensky-local
+- **Where can I download the kit?** The kit comes as a folder of Python files at https://github.com/linnoff88-dev/arckhe-opensky-local
 
 ## The process from start to finish (8 steps)
 
@@ -32,7 +32,7 @@ Read the repository at https://github.com/inematds/opensky-local (the README and
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/opensky-local && cd opensky-local` | 🤖 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-opensky-local && cd opensky-local` | 🤖 |
 | 2 | Test the kit | `python3 -m unittest discover -s tests -t .` → `Ran 26 tests … OK` | ⚙️ |
 | 3 | Choose a connection | `python3 -m kit escolher --privado` (or `--chatgpt`, `--tela-ao-vivo`, `--ram 8`) | ⚙️ |
 | 4 | Install OpenSky (and Ollama if running locally) | follow the steps in [kit/instalar.md](kit/instalar.md) (in Portuguese) and verify the SHA256 checksum | 🧠 + 🤖 |

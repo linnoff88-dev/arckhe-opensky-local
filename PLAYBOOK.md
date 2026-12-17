@@ -43,7 +43,7 @@ opensky-local/
 
 ### Passo 1 — o kit (🤖)
 - Objetivo: ter a pasta e os testes passando.
-- Comando: `git clone https://github.com/inematds/opensky-local && cd opensky-local && python3 -m unittest discover -s tests -t .`
+- Comando: `git clone https://github.com/linnoff88-dev/arckhe-opensky-local && cd opensky-local && python3 -m unittest discover -s tests -t .`
 - Pronto quando: `Ran 26 tests … OK`.
 
 ### Passo 2 — escolher a conexão (⚙️)

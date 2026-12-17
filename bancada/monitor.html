@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monitor ao vivo — servidor de exemplo (bancada de teste)</title>
@@ -55,7 +56,7 @@ function passo(){
   g.clearRect(0,0,900,300);
   const y=v=>290-(v-20)*3.6;
   g.setLineDash([8,6]);g.strokeStyle='#ef4444';g.beginPath();g.moveTo(0,y(80));g.lineTo(900,y(80));g.stroke();g.setLineDash([]);
-  [[amarelo,'#facc15'],[azul,'#60a5fa']].forEach(([s,c])=>{g.strokeStyle=c;g.lineWidth=3;g.beginPath();
+  [[amarelo,'#6c67bd'],[azul,'#60a5fa']].forEach(([s,c])=>{g.strokeStyle=c;g.lineWidth=3;g.beginPath();
     s.forEach((v,i)=>{const x=i*15;i?g.lineTo(x,y(v)):g.moveTo(x,y(v));});g.stroke();});
 }
 for(let i=0;i<59;i++){t++;amarelo.push(47+Math.sin(t/3)*3);azul.push(40+Math.cos(t/4)*2);}

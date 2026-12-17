@@ -1,6 +1,6 @@
-# OpenSky Local — kit gratuito de INEMA
+# OpenSky Local — kit gratuito de ARCKHÉ AI
 
-[![OpenSky Local](guia/assets/banner-es.jpg)](https://inematds.github.io/opensky-local/guia/es/)
+[![OpenSky Local](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-opensky-local/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
@@ -10,21 +10,21 @@ OpenSky es un agente gratuito y de código abierto que maneja tu computadora por
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/opensky-local/guia/es/**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-opensky-local/guia/es/**
 
 Construir desde cero: [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
 
 ## Solicitud para pegar en tu IA
 
 ```text
-Lee el repositorio https://github.com/inematds/opensky-local (el README y la carpeta kit). Explícame en lenguaje sencillo qué hace OpenSky, qué datos salen de mi computadora con cada conexión y cuáles son los riesgos. No instales ni cambies nada hasta que te dé mi aprobación. Primero pregúntame qué sistema uso, si quiero que ningún dato salga de mi computadora, si tengo una suscripción a ChatGPT y cuánta memoria tengo. Descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se superaron. Ejecuta "python3 -m kit escolher" con mis respuestas y explícame la recomendación. Cuando te dé mi aprobación, muéstrame el archivo adecuado en la página oficial de versiones y cómo verificar el SHA256. Guíame paso a paso por la instalación y los permisos. La primera prueba se hace sin IA: "label Olá" y "Role para baixo". Luego abre el entorno de pruebas del kit y dame la solicitud preparada para el panel de ventas. Yo la pego en OpenSky y tú ejecutas "python3 -m kit conferir" con su respuesta y me dices la calificación. Recuérdame que mantenga activada la aprobación para cada acción ("Ask for every action") antes de hacer cualquier cosa que implique dinero, envíos o eliminaciones.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-opensky-local (el README y la carpeta kit). Explícame en lenguaje sencillo qué hace OpenSky, qué datos salen de mi computadora con cada conexión y cuáles son los riesgos. No instales ni cambies nada hasta que te dé mi aprobación. Primero pregúntame qué sistema uso, si quiero que ningún dato salga de mi computadora, si tengo una suscripción a ChatGPT y cuánta memoria tengo. Descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se superaron. Ejecuta "python3 -m kit escolher" con mis respuestas y explícame la recomendación. Cuando te dé mi aprobación, muéstrame el archivo adecuado en la página oficial de versiones y cómo verificar el SHA256. Guíame paso a paso por la instalación y los permisos. La primera prueba se hace sin IA: "label Olá" y "Role para baixo". Luego abre el entorno de pruebas del kit y dame la solicitud preparada para el panel de ventas. Yo la pego en OpenSky y tú ejecutas "python3 -m kit conferir" con su respuesta y me dices la calificación. Recuérdame que mantenga activada la aprobación para cada acción ("Ask for every action") antes de hacer cualquier cosa que implique dinero, envíos o eliminaciones.
 ```
 
 ## Cómo usarlo sin instalar y dónde descargarlo
 
-- **¿Solo quieres entender cómo funciona?** La [guía](https://inematds.github.io/opensky-local/guia/es/) muestra las tres rutas, qué datos salen de tu PC y qué controles de seguridad hay.
+- **¿Solo quieres entender cómo funciona?** La [guía](https://linnoff88-dev.github.io/arckhe-opensky-local/guia/es/) muestra las tres rutas, qué datos salen de tu PC y qué controles de seguridad hay.
 - **¿Dónde descargar OpenSky?** Instaladores oficiales en https://github.com/saadkamal/opensky/releases (Windows, Mac, Linux).
-- **¿Dónde descargar el kit?** No tiene instalador: es una carpeta con archivos de Python en https://github.com/inematds/opensky-local
+- **¿Dónde descargar el kit?** No tiene instalador: es una carpeta con archivos de Python en https://github.com/linnoff88-dev/arckhe-opensky-local
 
 ## El proceso, de principio a fin (8 pasos)
 
@@ -32,7 +32,7 @@ Lee el repositorio https://github.com/inematds/opensky-local (el README y la car
 
 | # | Paso | Comando / qué ocurre | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/opensky-local && cd opensky-local` | 🤖 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-opensky-local && cd opensky-local` | 🤖 |
 | 2 | Probar el kit | `python3 -m unittest discover -s tests -t .` → `Ran 26 tests … OK` | ⚙️ |
 | 3 | Elegir la conexión | `python3 -m kit escolher --privado` (o `--chatgpt`, `--tela-ao-vivo`, `--ram 8`) | ⚙️ |
 | 4 | Instalar OpenSky (y Ollama si la conexión es local) | sigue los pasos de [kit/instalar.md](kit/instalar.md) (en portugués) y verifica el SHA256 | 🧠 + 🤖 |
